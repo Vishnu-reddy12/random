@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content:space-evenly;
+            align-items: center;
+            padding-top: 30vh;
+            background-image: url("https://t4.ftcdn.net/jpg/03/11/91/31/360_F_311913153_P0hJB7sk03hHgZVoLD3EjYrgDLZPNR7c.jpg");
+            background-repeat: repeat;
+        }
+        .container {
+            border: 2pxsolid blue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            box-shadow: 0 0 20px red;
+            height: 40vh;
+            width: 550px;
+            background-color:orange;
+            color:white;
+
+        }
+    </style>
+   
+</head>
+<body>
+    <div class="container">
+        <h1>😂 Random Joke Generator</h1>
+        <div id="joke-box" class=""joke-box>
+            <p id="setup">click below to get joke</p>
+            <p id="punchline"></p>
+        </div>
+        <button id="getjoke">Get Joke</button>
+    </div>
+    <script src="random.js"></script>
+</body>
+</html>
